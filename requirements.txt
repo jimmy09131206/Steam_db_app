@@ -1,0 +1,6 @@
+pandas
+flask
+mysql-connector-python
+google-genai
+werkzeug
+flet
